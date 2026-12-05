@@ -115,6 +115,7 @@
 /* ---------- The finished plan ---------- */
 #plan .result { background: var(--vtb-tint); border-block: 1px solid var(--vtb-line); padding: 42px 0; scroll-margin: 16px; }
 #plan .result-foot { padding: 4px 0 40px; border-top: 0; }
+#plan:has(.toolbar) .result-foot { display: none; }
 #plan .result:not(.result-foot) { border-bottom: 0; }
 #plan .dayhead { display: flex; justify-content: space-between; gap: 15px; align-items: center; }
 #plan .dayhead p { color: var(--vtb-muted); }
