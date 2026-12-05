@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plan Your Own Trip | Visit Thunder Bay</title>
+<meta name="theme-color" content="#0f426b">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/plan.css">
+</head>
+<body>
+<a class="skip" href="#builder">Skip to the plan builder</a>
+
+<!-- Page chrome: the Visit Thunder Bay header, title band and footer. At launch this page sits inside the real site, which supplies these. -->
+<div class="vtb-top">
+    <div class="vtb-top-in">
+        <span class="vtb-im">I’m…</span>
+        <nav aria-label="Audience">
+            <a href="https://www.visitthunderbay.com/plan-your-trip/">Here for Leisure</a>
+            <a href="https://www.visitthunderbay.com/business/">Here for Business</a>
+            <a href="https://www.visitthunderbay.com/event-hosting/sport-event-hosting/">Here for Sports</a>
+            <a href="https://www.visitthunderbay.com/industry/">Here for Industry</a>
+            <a href="https://www.visitthunderbay.com/destination-development/funding/">Here for Funding</a>
+        </nav>
+    </div>
+</div>
+<header class="vtb-header">
+    <div class="vtb-header-in">
+        <a class="vtb-logo" href="https://www.visitthunderbay.com/" aria-label="Visit Thunder Bay home">
+            <img src="https://www.visitthunderbay.com/wp-content/uploads/2026/05/VTB-LogoOrange-01.png" alt="Visit Thunder Bay" width="401" height="81">
+        </a>
+        <button class="vtb-menubtn" id="menubtn" aria-controls="mainnav" aria-expanded="false">Menu</button>
+        <nav class="vtb-main" id="mainnav" aria-label="Main navigation">
+            <a class="d-teal current" href="https://www.visitthunderbay.com/plan-your-trip/" aria-current="page">Plan your trip</a>
+            <a class="d-pink" href="https://www.visitthunderbay.com/see-do/">See and do</a>
+            <a class="d-orange" href="https://www.visitthunderbay.com/inspiration/">Inspiration</a>
+            <a class="d-navy" href="https://thunderbay.reservationsystems.com/">Book your stay</a>
+        </nav>
+    </div>
+</header>
+
+<section class="vtb-title">
+    <div class="vtb-wrap">
+        <h1>Itineraries &amp; Tours</h1>
+        <nav class="vtb-crumbs" aria-label="Breadcrumb">
+            <a href="https://www.visitthunderbay.com/">Home</a><span aria-hidden="true">/</span>
+            <a href="https://www.visitthunderbay.com/plan-your-trip/">Plan your trip</a><span aria-hidden="true">/</span>
+            <span>Itineraries &amp; Tours</span>
+        </nav>
+    </div>
+</section>
+
+<section class="vtb-intro">
+    <div class="vtb-wrap">
+        <h2>Build your own Thunder Bay plan</h2>
+        <p>Tell us when you’re visiting and how you like to travel, and we’ll put together a day-by-day plan of places to see, eat and explore, drawing on the local stories and
+            stops behind the Thunder Bay Tour App. Prefer a ready-made route? Browse the <a href="https://www.visitthunderbay.com/plan-your-trip/itineraries-tours/">curated itineraries and tours</a>.</p>
+    </div>
+</section>
+
+<!-- The widget's root: the date form, the progress and the finished plan are all drawn here (js/templates.js). -->
+<main id="plan" aria-live="polite"></main>
+
+<section class="vtb-app">
+    <div class="vtb-wrap vtb-app-grid">
+        <div>
+            <h2>View our Driftscape Tour App</h2>
+            <p>Designed for today’s traveller, this interactive app uses your phone’s GPS to guide you through Thunder Bay with easy-to-follow, turn-by-turn directions. Follow a themed itinerary,
+                explore historic neighbourhoods, chase scenic viewpoints, or set out on a full-day sightseeing adventure.</p>
+            <p>Tours and itineraries can be downloaded in advance, so you can explore confidently even when you’re off the grid.</p>
+            <p class="vtb-btns">
+                <a class="vtb-btn" href="https://webapp.driftscape.com/map">View our tour web app</a>
+                <a class="vtb-btn" href="https://www.driftscape.com/">Learn more on Driftscape</a>
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer class="vtb-footer">
+    <div class="vtb-wrap vtb-foot-grid">
+        <img class="vtb-foot-logo" src="https://www.visitthunderbay.com/wp-content/uploads/2026/05/VTB-LogoWhite-01.png" alt="Visit Thunder Bay" width="401" height="81">
+        <ul>
+            <li><a href="https://www.visitthunderbay.com/contact-us/">Contact us</a></li>
+            <li><a href="https://www.visitthunderbay.com/business-directory/">Business Directory</a></li>
+            <li><a href="https://www.visitthunderbay.com/events/">Events Calendar</a></li>
+            <li><a href="https://www.visitthunderbay.com/">Full Sitemap</a></li>
+        </ul>
+        <ul>
+            <li><a href="https://www.thunderbay.ca/">City of Thunder Bay</a></li>
+            <li><a href="https://www.destinationontario.com/">Destination Ontario</a></li>
+            <li><a href="https://northernontario.travel/">Northern Ontario Travel</a></li>
+        </ul>
+    </div>
+    <div class="vtb-legal">
+        <div class="vtb-wrap">
+            <p>Design concept by Simplified.Travel. This page is a demonstration that borrows the look of visitthunderbay.com; it is not published by Visit Thunder Bay. Plans are generated by AI from Visit Thunder Bay’s Driftscape tours and stops and from Google Places, and may be wrong: confirm hours, seasons and bookings with each business.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- The Simplified Travel SDK: one classic script, no framework. -->
+<script src="vendor/plan-widget.js"></script>
+<script src="config.js"></script>
+<script>
+    // Local overrides (git-ignored config.local.js), only when the page is on this machine (served from localhost, or
+    // opened straight from disk, where the hostname is empty): the deployed site never asks for it
+    if (location.protocol === 'file:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) document.write('<script src="config.local.js"><\/script>');
+</script>
+<script src="js/templates.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
