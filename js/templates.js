@@ -54,7 +54,7 @@
             </div>
             <div class="side-body">
                 <p>Walk the murals, tour the food producers or follow a 2-day itinerary with audio from local voices, in the Thunder Bay Tour App.</p>
-                <a class="textlink" href="https://webapp.driftscape.com/map">Open the tour web app</a>
+                <a class="textlink" href="https://webapp.driftscape.com/map?key=U0VNQW54WHJkdnVoUTUyMkIwRDNxdz09">Open the tour web app</a>
             </div>
         </aside>
     `;
