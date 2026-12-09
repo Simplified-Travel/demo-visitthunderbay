@@ -183,10 +183,15 @@
                         </fieldset>
                         <fieldset>
                             <legend>What are you interested in doing this trip?</legend>
+                            <p class="hint">Tick what you’d like to do; use ✕ for what you’d rather skip.</p>
                             <div class="choices">
                                 ${(view.interests && view.interests.length ? view.interests : INTERESTS).map(function (name) {
-                                    var chosen = (view.values.likes || []).indexOf(name) !== -1;
-                                    return html`<label class="choice"><input type="checkbox" name="likes" value="${name}" ${chosen ? 'checked' : ''}><span>${name}</span></label>`;
+                                    var liked = (view.values.likes || []).indexOf(name) !== -1;
+                                    var disliked = (view.values.dislikes || []).indexOf(name) !== -1;
+                                    return html`<span class="choice interest">
+                                        <label class="yes"><input type="checkbox" name="likes" value="${name}" ${liked ? 'checked' : ''}><span>${name}</span></label>
+                                        <label class="no"><input type="checkbox" name="dislikes" value="${name}" ${disliked ? 'checked' : ''} aria-label="Not interested in ${name}"><span title="Not interested in ${name}">✕</span></label>
+                                    </span>`;
                                 })}
                             </div>
                             <label class="field more" for="detail">More detail (optional)</label>
