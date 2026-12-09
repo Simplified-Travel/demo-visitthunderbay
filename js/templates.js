@@ -66,6 +66,8 @@
     // The questions beyond the dates. The budget levels are the platform's 1 (frugal) to 5 (luxury); their words come
     // from the widget's 'budget N' texts. The transport modes are spelled the way the platform spells them.
     var BUDGETS = ['1', '2', '3', '4', '5'];
+    // What visitors can say they want to do. The planner's own `interests` list (view.interests) is used when it has one.
+    var INTERESTS = ['Hiking', 'Waterfalls', 'Museums', 'History', 'Art', 'Food & drink', 'Family fun', 'Wildlife', 'Paddling', 'Scenic drives', 'Shopping', 'Nightlife'];
     var TRANSPORT = ['Car', 'Walking', 'Bicycle', 'Public Transit', 'Taxi', 'Uber'];
 
     function today() {
@@ -178,6 +180,22 @@
                                     return html`<label class="choice"><input type="checkbox" name="transport" value="${mode}" ${chosen ? 'checked' : ''}><span>${mode}</span></label>`;
                                 })}
                             </div>
+                        </fieldset>
+                        <fieldset>
+                            <legend>What are you interested in doing this trip?</legend>
+                            <p class="hint">Tick what you’d like to do; use ✕ for what you’d rather skip.</p>
+                            <div class="choices">
+                                ${(view.interests && view.interests.length ? view.interests : INTERESTS).map(function (name) {
+                                    var liked = (view.values.likes || []).indexOf(name) !== -1;
+                                    var disliked = (view.values.dislikes || []).indexOf(name) !== -1;
+                                    return html`<span class="choice interest">
+                                        <label class="yes"><input type="checkbox" name="likes" value="${name}" ${liked ? 'checked' : ''}><span>${name}</span></label>
+                                        <label class="no"><input type="checkbox" name="dislikes" value="${name}" ${disliked ? 'checked' : ''} aria-label="Not interested in ${name}"><span title="Not interested in ${name}">✕</span></label>
+                                    </span>`;
+                                })}
+                            </div>
+                            <label class="field more" for="detail">More detail (optional)</label>
+                            <textarea id="detail" name="detail" rows="2" placeholder="Anything else we should know?">${view.values.detail || ''}</textarea>
                         </fieldset>
                         <div class="actionrow">
                             <button class="primary" type="submit" ${view.submitting ? 'disabled' : ''}>${ctx.t(view.submitting ? 'creating' : 'create plan')}</button>
