@@ -2,7 +2,7 @@
 
 Working demo of the Simplified Travel plan generator inside a page that looks like Visit Thunder Bay's
 [Itineraries & Tours](https://www.visitthunderbay.com/plan-your-trip/itineraries-tours/) section. Built on the Simplified Travel
-[st-frontend-sdk](https://github.com/Simplified-Travel/st-frontend-sdk) (`plan-widget.js`, build of SDK `main` at PR #33).
+[st-frontend-sdk](https://github.com/Simplified-Travel/st-frontend-sdk) (`plan-widget.js`, build of the SDK branch `feat/interests-question` (adds the interests question)).
 It follows the same pattern as [demo-driftscape](https://github.com/Simplified-Travel/demo-driftscape).
 
 Plain HTML, CSS and JavaScript. No build step. At launch the real page becomes a sub-page of visitthunderbay.com, so the site
