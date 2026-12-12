@@ -123,6 +123,17 @@
 #plan .thoughts li[data-st-age='0'] { color: var(--vtb-ink); font-size: 1.08rem; font-weight: 600; }
 #plan .thoughts li[data-st-age='2'] { font-size: .86rem; }
 
+/* A stop being made again: the same progress, drawn where the stop was, without the page-wide frame and side card */
+#plan .pending { margin: 12px 0; padding: 20px 22px; border: 1px dashed var(--vtb-teal); border-radius: 10px; background: #fff; }
+#plan .pending:focus { outline: none; }
+#plan .pending:focus-visible { outline: 3px solid var(--vtb-navy); outline-offset: 2px; }
+#plan .pending .body-grid { display: block; width: auto; padding: 0; margin: 0; }
+#plan .pending .body-grid > :not(.making) { display: none; }
+#plan .pending .making h2 { font-size: 1.3rem; margin-bottom: 12px; }
+#plan .pending .making .over, #plan .pending .making .byline { display: none; }
+#plan .pending .stoprow { margin-top: 8px; }
+#plan .pending .thoughts { margin-bottom: 0; }
+
 /* ---------- The finished plan ---------- */
 #plan .result { background: var(--vtb-tint); border-block: 1px solid var(--vtb-line); padding: 42px 0; scroll-margin: 16px; }
 #plan .result-foot { padding: 4px 0 40px; border-top: 0; }
