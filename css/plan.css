@@ -22,7 +22,7 @@
     --st-text: var(--vtb-ink);
     --st-primary: var(--vtb-navy);
     --st-font-family: var(--vtb-body);
-    --st-font-size: 17px;
+    --st-font-size: inherit;
     --st-line-height: 1.5;
     color: var(--vtb-ink);
     font-family: var(--vtb-body);
