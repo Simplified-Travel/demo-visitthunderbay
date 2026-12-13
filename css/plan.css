@@ -124,7 +124,7 @@
 #plan .thoughts li[data-st-age='2'] { font-size: .86rem; }
 
 /* A stop being made again: the same progress, drawn where the stop was, without the page-wide frame and side card */
-#plan .pending { margin: 12px 0; padding: 20px 22px; border: 1px dashed var(--vtb-teal); border-radius: 10px; background: #fff; }
+#plan .pending > div { padding: 18px 22px; border: 1px dashed var(--vtb-teal); border-radius: 10px; background: #fff; }
 #plan .pending:focus { outline: none; }
 #plan .pending:focus-visible { outline: 3px solid var(--vtb-navy); outline-offset: 2px; }
 #plan .pending .body-grid { display: block; width: auto; padding: 0; margin: 0; }
